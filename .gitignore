@@ -1,0 +1,15 @@
+# rahasia
+.env
+.env.*
+
+# lingkungan & cache
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# samples
+samples/
+
+# model
+model/
