@@ -1,0 +1,24 @@
+# rahasia
+.env
+.env.*
+
+# lingkungan & cache
+.venv
+.git
+**/__pycache__
+.pytest_cache
+.DS_Store
+
+# tidak dipakai di image
+tests
+scripts
+samples
+*.md
+Dockerfile
+
+# hanya best_float16.tflite yang dipakai
+model/variables
+model/assets
+model/saved_model.pb
+model/fingerprint.pb
+model/best_float32.tflite
